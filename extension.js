@@ -34,7 +34,7 @@ export default class AddToSteam extends Extension {
                     return og.call(this, ...args);
 
                 
-                this.steamButton = this.addAction("Add To Steam", async () => {
+                this.steamButton = this.addAction(_("Add To Steam"), async () => {
                     try {
                         const tempFile = Gio.File.new_for_path("/tmp/addnonsteamgamefile");
                         tempFile.create_async(Gio.FileCreateFlags.NONE, GLib.PRIORITY_DEFAULT, null);
