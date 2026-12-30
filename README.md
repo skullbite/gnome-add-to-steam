@@ -1,4 +1,10 @@
-# Add to Steam for GNOME
+<h1>
+  Add to Steam for GNOME 
+  <a href="https://extensions.gnome.org/extension/8760/add-to-steam/">
+    <img height="80" alt="Get it on GNOME Extensions" src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extensions-badge/refs/heads/master/get-it-on-ego.svg" />
+  </a>
+</h1>
+
 An extension that allows you to add executables to steam without having to open, or restart steam; Just like SteamOS.
 
 ## Screenshots
