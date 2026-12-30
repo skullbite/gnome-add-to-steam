@@ -12,13 +12,15 @@ jobs:
             - name: Checkout
               uses: actions/checkout@v4
 
+            - name: Install Gettext
+              run: sudo apt install -y gettext
+              
             - name: Setup Just
               uses: extractions/setup-just@v3
 
             - name: Zip Extension
               run: |
                 just zip-extension
-            
 
             - name: Release
               uses: softprops/action-gh-release@v2
