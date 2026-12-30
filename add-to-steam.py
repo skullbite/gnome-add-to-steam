@@ -1,8 +1,16 @@
+import gettext
 import subprocess
 from os import path, popen, access, X_OK
 
 from gi.repository import GObject, Nautilus
 from urllib.parse import urlparse, unquote, quote
+
+_locale_dir = path.join(path.dirname(path.realpath(__file__)), "locale")
+_ = gettext.translation(
+    "gnome-shell-extension-add-to-steam",
+    localedir=_locale_dir,
+    fallback=True,
+).gettext
 
 
 SUPPORTED_MIMES = (
@@ -38,7 +46,7 @@ class AddToSteam(GObject.GObject, Nautilus.MenuProvider):
 
         item = Nautilus.MenuItem(
             name="AddToSteam::Add",
-            label="Add to Steam",
+            label=_("Add to Steam"),
         )
         
         item.connect("activate", self.run_add_to_steam, files)
